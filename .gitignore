@@ -1,0 +1,25 @@
+# Ignore build and binary files
+*.exe
+*.o
+*.obj
+*.out
+*.class
+*.dll
+*.so
+*.a
+*.lib
+
+# Ignore data and temporary files
+*.dat
+*.tmp
+*.log
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore PDF and report files
+*.pdf
